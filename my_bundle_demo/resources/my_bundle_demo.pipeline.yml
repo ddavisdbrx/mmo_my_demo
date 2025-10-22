@@ -1,0 +1,14 @@
+# The main pipeline for my_bundle_demo
+resources:
+  pipelines:
+    my_bundle_demo_pipeline:
+      name: my_bundle_demo_pipeline
+      catalog: ddavis_catalog
+      schema: my_bundle_demo_${bundle.target}
+      serverless: true
+      libraries:
+        - notebook:
+            path: ../src/pipeline.ipynb
+
+      configuration:
+        bundle.sourcePath: ${workspace.file_path}/src

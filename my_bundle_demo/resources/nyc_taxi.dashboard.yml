@@ -1,0 +1,6 @@
+resources:
+  dashboards:
+    nyc_taxi:
+      display_name: "nyc_taxi"
+      warehouse_id: bd54c03663407752
+      file_path: ../src/my_demo_dashboard.lvdash.json
